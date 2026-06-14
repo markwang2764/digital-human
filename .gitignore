@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 流水线产物
+dh/output/
+*.mp4
+
+# 系统
+.DS_Store
+
+# harness（任务板自身不进版本，worktree 隔离用）
+.taskboard/

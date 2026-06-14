@@ -1,0 +1,28 @@
+[
+  {
+    "pid": "SKU001",
+    "title": "纯棉夏季短袖T恤",
+    "selling_points": ["100%新疆长绒棉", "亲肤透气不易变形", "5种基础色可选"],
+    "facts": {
+      "price": "￥59",
+      "stock": "1280",
+      "material": "100%棉",
+      "sizes": "S/M/L/XL/XXL",
+      "shipping": "48小时内发货"
+    },
+    "category": "服饰"
+  },
+  {
+    "pid": "SKU002",
+    "title": "便携榨汁杯",
+    "selling_points": ["USB充电随身带", "六叶刀头快速出汁", "食品级材质"],
+    "facts": {
+      "price": "￥89",
+      "stock": "350",
+      "capacity": "400ml",
+      "battery": "2000mAh",
+      "warranty": "一年质保"
+    },
+    "category": "家居小电"
+  }
+]
